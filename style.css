@@ -200,6 +200,32 @@ body {
   border-top: 1px solid #f1f5f9;
 }
 
+.footer-contact {
+  margin-bottom: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.footer-contact a {
+  color: #6366f1;
+  text-decoration: none;
+  font-size: 0.95rem;
+  font-weight: 400;
+  transition: color 0.2s ease;
+}
+
+.footer-contact a:hover {
+  color: #8b5cf6;
+}
+
+.footer-divider {
+  color: #cbd5e1;
+  font-size: 0.85rem;
+}
+
 .footer p {
   font-size: 0.85rem;
   color: #94a3b8;
